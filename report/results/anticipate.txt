@@ -1,0 +1,22 @@
+
+== IWDA daily 2022-26: 60 months, 41 prepaid on a signal
+  anticipate (signal-day close) gap €, %, per-year cumulative gap: (503, np.float64(0.58), {2022: -43, 2023: -53, 2024: 191, 2025: 340, 2026: 503})
+  anticipate (next-morning open)  : (581, np.float64(0.67), {2022: -62, 2023: -62, 2024: 180, 2025: 407, 2026: 581})
+  always one month ahead          : (629, np.float64(0.73), {2022: -68, 2023: 9, 2024: 331, 2025: 404, 2026: 629})
+  random-day prepay (same months) : mean +0.07%  5-95% [-0.23, +0.38]  signal beats 100% of random runs
+
+== IWDA 4h Apr24-26: 33 months, 24 prepaid on a signal
+  anticipate (signal-day close) gap €, %, per-year cumulative gap: (270, np.float64(0.68), {2024: 65, 2025: 189, 2026: 270})
+  always one month ahead          : (422, np.float64(1.06), {2024: 163, 2025: 225, 2026: 422})
+  random-day prepay (same months) : mean +0.48%  5-95% [+0.10, +0.86]  signal beats 80% of random runs
+
+== VWCE daily 2022-26: 60 months, 41 prepaid on a signal
+  anticipate (signal-day close) gap €, %, per-year cumulative gap: (498, np.float64(0.58), {2022: -48, 2023: -19, 2024: 199, 2025: 358, 2026: 498})
+  anticipate (next-morning open)  : (603, np.float64(0.7), {2022: -71, 2023: -33, 2024: 215, 2025: 442, 2026: 603})
+  always one month ahead          : (606, np.float64(0.7), {2022: -74, 2023: -7, 2024: 290, 2025: 380, 2026: 606})
+  random-day prepay (same months) : mean +0.10%  5-95% [-0.20, +0.41]  signal beats 99% of random runs
+
+== VWCE 4h Apr24-26: 33 months, 24 prepaid on a signal
+  anticipate (signal-day close) gap €, %, per-year cumulative gap: (327, np.float64(0.82), {2024: 61, 2025: 198, 2026: 327})
+  always one month ahead          : (433, np.float64(1.08), {2024: 153, 2025: 230, 2026: 433})
+  random-day prepay (same months) : mean +0.56%  5-95% [+0.18, +0.95]  signal beats 87% of random runs
