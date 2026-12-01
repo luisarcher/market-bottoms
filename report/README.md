@@ -117,7 +117,7 @@ IWDA, daily signal, cumulative gap at each year end:
 
 1. For the regular monthly amount, buy on day 1 (or on payday). Waiting for a bottom did not pay over 2022–2026.
 2. If you have spare cash, invest it now and stay a month ahead. That beat both the bottom rule and prepaying on signals.
-3. The alert is still useful as a prompt to invest *extra* money in sell-offs (for example April 2025), but not as a reason to delay the regular amount.
+3. Don't hold extra cash back waiting for a crash either. Carrying cash until the next signal was the worst variant tested (about −0.4%). The signal picks cheaper days than chance, but waiting for it costs about as much as it saves. The alert's remaining value is probably behavioural: a nudge to keep buying, not selling, during sell-offs such as April 2025. The backtest cannot measure that.
 4. Bigger levers than timing:
    - how much you save each month;
    - never skipping a month;
